@@ -9,7 +9,7 @@ import os
 import urllib.parse
 import urllib.request
 
-URL = "https://api.okdata.online/v1/weibo/posts/search"
+URL = "https://api.okdata.online/v1/weibo/search/posts"
 PARAMS = {"query": "新品发布"}
 
 
