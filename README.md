@@ -2,7 +2,7 @@
 
 **微博数据 API · 微博搜索 · 微博评论采集 · 微博用户主页 · 微博热搜榜。**
 
-这个仓库是 [okdata](https://okdata.online/zh/?src=gh-weibo-api) 的微博接口示例：18 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用订阅。不用登录平台账号，不用 Cookie，不开浏览器，所以也不存在账号被风控的问题。
+这个仓库是 [okdata](https://okdata.online/zh/?src=gh-weibo-api) 的微博接口示例：16 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用订阅。不用登录平台账号，不用 Cookie，不开浏览器，所以也不存在账号被风控的问题。
 
 [免费注册拿 Key（新 key 自带 $0.20 试用额度）](https://okdata.online/zh/signup/?src=gh-weibo-api) · [全部接口文档](https://okdata.online/zh/apis/?src=gh-weibo-api) · [接入 AI（MCP）](https://okdata.online/zh/mcp/?src=gh-weibo-api)
 
@@ -16,9 +16,7 @@
 | [微博详情](https://okdata.online/zh/apis/weibo/posts/get/?src=gh-weibo-api) | 按 ID 或链接取一条微博：全文（长微博也是全文）、作者、点赞、评论、转发、阅读数（视频微博是播放数）、图片、话题和 IP 属地。 | $0.0025 / 次 | `GET /v1/weibo/get/post` |
 | [微博评论](https://okdata.online/zh/apis/weibo/posts/comments/list/?src=gh-weibo-api) | 按 ID 或链接取微博评论，按热度排：内容、评论者、点赞、回复数、发布时间和 IP 属地。 | $0.0025 / 次 | `GET /v1/weibo/list/post_comments` |
 | [微博评论回复](https://okdata.online/zh/apis/weibo/comments/replies/list/?src=gh-weibo-api) | 按评论 ID 取它下面的回复：内容、回复者、点赞、回复的是哪一条（parent_id）、发布时间和 IP 属地。 | $0.0025 / 次 | `GET /v1/weibo/list/comment_replies` |
-| [微博点赞用户](https://okdata.online/zh/apis/weibo/posts/likers/list/?src=gh-weibo-api) | 按 ID 或链接取最近给这条微博点赞的账号，约 50 个：昵称、简介、头像、认证和认证类型、粉丝、关注、微博数，以及资料里填的性别和地区。 | $0.0025 / 次 | `GET /v1/weibo/list/post_likers` |
 | [微博用户微博](https://okdata.online/zh/apis/weibo/users/posts/list/?src=gh-weibo-api) | 按用户 ID 取账号主页上的微博（原创和转发），从新到旧：正文（长微博在这里是截短的，ext.text_truncated 标明）、点赞、评论、转发、视频播放数、图片和话题。 | $0.0025 / 次 | `GET /v1/weibo/list/user_posts` |
-| [微博用户粉丝列表](https://okdata.online/zh/apis/weibo/users/followers/list/?src=gh-weibo-api) | 关注这个用户的账号，每页 20 个：昵称、简介、头像、认证和认证类型、粉丝、关注、微博数、注册时间，以及资料里填的性别和地区。微博只给前几页。 | $0.0025 / 次 | `GET /v1/weibo/list/user_followers` |
 | [微博用户搜索](https://okdata.online/zh/apis/weibo/users/search/?src=gh-weibo-api) | 按关键词搜微博账号：用户 ID、昵称、头像和主页链接。 | $0.0025 / 次 | `GET /v1/weibo/search/users` |
 | [微博用户视频](https://okdata.online/zh/apis/weibo/users/videos/list/?src=gh-weibo-api) | 按用户 ID 取账号的视频，从新到旧：微博 ID 和正文（截短）、播放数、时长和封面。不给发布时间；weibo.posts.get 有发布时间和其他数据。 | $0.0025 / 次 | `GET /v1/weibo/users/videos/list` |
 | [微博视频转文字](https://okdata.online/zh/apis/weibo/videos/transcript/get/?src=gh-weibo-api) | 按微博 ID 或链接取微博里的视频里说的话：全文和带时间的分段，由语音识别从视频声音转写。支持 30 分钟以内的视频，更长的会被拒绝。同一个视频再次查询直接返回已转好的文字。 | $0.06 / 次 | `GET /v1/weibo/videos/transcript/get` |
@@ -104,7 +102,7 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ## English
 
-Examples for the okdata Weibo API: 18 live endpoints behind one API key, pay per call from $0.0025, no platform login or cookies. Sign up at https://okdata.online/signup/?src=gh-weibo-api, docs at https://okdata.online/apis/?src=gh-weibo-api, MCP at https://okdata.online/mcp/?src=gh-weibo-api.
+Examples for the okdata Weibo API: 16 live endpoints behind one API key, pay per call from $0.0025, no platform login or cookies. Sign up at https://okdata.online/signup/?src=gh-weibo-api, docs at https://okdata.online/apis/?src=gh-weibo-api, MCP at https://okdata.online/mcp/?src=gh-weibo-api.
 
 ## License
 
